@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OtakuMart - Payment</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  </head>
+<body>
+  <header>
+    <h1 class="logo">OtakuMart</h1>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Shop</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-content">
+      <h2 class="slide-in">Complete Your Payment</h2>
+      <p>Select a preferred method and enter your details.</p>
+    </div>
+  </section>
+  <section class="payment-section">
+    <form class="payment-form">
+      <h3>Choose Payment Method:</h3>
+      <!-- UPI Payment Option -->
+      <label for="upi-method"><input type="radio" name="method" id="upi-method" checked> UPI</label>
+      <input type="text" id="upi-id" name="upi-id" placeholder="Enter your UPI ID" required />
+      <label for="card-method"><input type="radio" name="method" id="card-method"> Debit/Credit Card</label>
+      <input type="text" id="card-number" name="card-number" placeholder="Card Number" maxlength="16" required />
+      <input type="text" id="card-name" name="card-name" placeholder="Name on Card" required />
+      <div class="flex-input">
+        <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" maxlength="5" required/>
+        <input type="text" id="cvv" name="cvv" placeholder="CVV" maxlength="3" required/>
+      </div>
+      <label for="bank-method"><input type="radio" name="method" id="bank-method"> Net Banking</label>
+      <select id="bank" name="bank" required>
+        <option selected disabled>Select Your Bank</option>
+        <option value="hdfc">HDFC</option>
+        <option value="icici">ICICI</option>
+        <option value="sbi">SBI</option>
+        <option value="axis">Axis</option>
+        <option value="kotak">Kotak</option>
+      </select>
+      <button type="submit" class="pay-btn">Proceed to Pay</button>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; 2025 OtakuMart. All rights reserved. | Designed with ❤️ by Anime Lovers</p>
+  </footer>
+<script src="main.js"></script>
+</body>
+</html>

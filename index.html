@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OtakuMart - Anime E-Store</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+ </head>
+<body>
+  <!-- Header -->
+  <header>
+     <h1 class="logo">OtakuMart</h1>
+    <nav class="navbar">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="openLoginForm()">Login</a> <!-- Login Link -->
+    </nav>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Level Up Your Anime Merch Game</h2>
+      <p>Discover exclusive collectibles, hoodies, figures, posters and more.</p>
+      <a href="products.html"><button class="cta-btn">Browse Collection</button></a>
+    </div>
+  </section>
+<!-- Promo Marquee Section -->
+<div id="promo" style="background-color: #ff5e5e; padding: 10px 0; color: white; font-weight: bold; font-size: 18px;">
+  <marquee behavior="scroll" direction="left" scrollamount="10" id="promoText">
+    🎯 Exclusive Anime Hoodies 30% OFF! | 🛒 Free shipping over ₹999! | 🎁 New Naruto & One Piece arrivals!
+  </marquee>
+</div>
+ <!-- Product Section -->
+  <section>
+    <div class="products-intro">
+      <h2>🔥 Featured Anime Picks</h2>
+      <p>Carefully handpicked items just for you</p>
+    </div>
+    <div class="card-container">
+      <!-- Example Product -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="D:\naruto.jpeg" alt="Naruto Hoodie">
+            <h4>Naruto Hoodie</h4>
+          </div>
+          <div class="flip-card-back">
+            <h4>Limited Edition</h4>
+            <p>High-quality print. Soft cotton.🔥</p>
+            <p class="price">₹999</p>
+            <button class="product-btn"
+              data-name="Naruto Hoodie"
+              data-price="999"
+              data-image="D:\naruto.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+<!-- Demon Slayer Sword -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="D:\tanjiro katana.jpeg" alt="Demon Slayer Sword">
+            <h4>Demon Slayer Sword</h4>
+          </div>
+          <div class="flip-card-back">
+            <h4>Tanjiro’s Blade</h4>
+            <p>Replica Katana with stand. ✨</p>
+            <p class="price">₹1499</p>
+            <button class="product-btn"
+              data-name="Demon Slayer Sword"
+              data-price="1499"
+              data-image="D:\tanjiro katana.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- AoT Mug -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="D:\aot mug.jpeg" alt="AoT Mug">
+            <h4>AoT Collectible Mug</h4>
+          </div>
+          <div class="flip-card-back">
+            <h4>Scout Regiment</h4>
+            <p>Microwave-safe ceramic mug. ☕</p>
+            <p class="price">₹399</p>
+            <button class="product-btn"
+              data-name="AoT Collectible Mug"
+              data-price="399"
+              data-image="D:\aot mug.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- New Table for Featured Anime Products -->
+  <section>
+<br/><br/>
+    <h2 align="center">Featured Anime Products</h2>
+    <table border="1" style="width: 100%; margin: 20px 0; text-align: center; border-collapse: collapse;">
+      <thead>
+        <tr style="background-color: #ff5e5e; color: white;">
+          <th>Product</th>
+          <th>Description</th>
+          <th>Price</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Naruto Hoodie</td>
+          <td>Limited edition hoodie with high-quality print.</td>
+          <td>₹999</td>
+          <td><button class="product-btn" data-name="Naruto Hoodie" data-price="999" data-image="naruto.jpeg">Add to Cart</button></td>
+        </tr>
+        <tr>
+          <td>Demon Slayer Sword</td>
+          <td>Replica katana with stand, perfect for fans.</td>
+          <td>₹1499</td>
+          <td><button class="product-btn" data-name="Demon Slayer Sword" data-price="1499" data-image="tanjiro_katana.jpeg">Add to Cart</button></td>
+        </tr>
+        <tr>
+          <td>AoT Mug</td>
+          <td>Scout Regiment ceramic mug, microwave-safe.</td>
+          <td>₹399</td>
+          <td><button class="product-btn" data-name="AoT Mug" data-price="399" data-image="aot_mug.jpeg">Add to Cart</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 OtakuMart. All rights reserved. | Designed with ❤️ for anime fans</p>
+  </footer>
+  <!-- Login Form Modal -->
+  <div class="login-form-container" id="loginForm">
+    <button class="close-btn" onclick="closeLoginForm()">X</button>
+    <h2 id="formTitle">Login</h2>
+    <input type="text" id="username" placeholder="Username"><br>
+    <input type="password" id="password" placeholder="Password"><br>
+    <div id="extraField" style="display: none;">
+      <input type="email" id="email" placeholder="Email"><br>
+    </div>
+    <button class="btn" onclick="submitForm()">Submit</button>
+    <div class="switch" onclick="switchForm()">Don't have an account? Sign up here</div>
+  </div>
+ <!-- Popup for Cart -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <p id="popup-message">Product added to cart!</p>
+      <div class="popup-buttons">
+        <button id="go-to-cart-btn">Go to Cart</button>
+        <button id="continue-btn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+<script src="main.js"></script>
+</body>
+</html>
